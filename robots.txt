@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kangterior.github.io/danji/sitemap.xml
